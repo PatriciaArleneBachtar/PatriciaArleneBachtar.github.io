@@ -4,7 +4,15 @@ const Q='[ADD: your part]', R='[ADD: results]';
 const DATA={
 me:{name:'Patricia Arlene Bachtar',nick:'Pat · Patrice',place:'Jakarta, Indonesia',phone:'+62 851-7165-2425',instagram:'https://instagram.com/patriciaarlnn',github:'https://github.com/PatriciaArleneBachtar',email:'patricia.a.b25@gmail.com',linkedin:'https://linkedin.com/in/patricia-arlene-bachtar/',hero:'img/hero.jpg',face:'img/face.jpg',
  line:'Information Systems student specializing in Big Data.',
- about:'I study Information Systems at Universitas Multimedia Nusantara. My projects cover data visualization, data warehousing and database design. I’m looking for a Data Analyst or Business Intelligence internship.',
+ about:'Hi, I'm Patricia, an Information Systems undergraduate with a growing interest in Data Analytics, Business Intelligence, and Big Data.
+
+I enjoy exploring data, uncovering patterns, and understanding the stories behind the numbers. For me, data is more than just numbers and visualizations. It's a way to understand problems, discover opportunities, and support better decisions.
+
+Throughout my academic journey, I've worked on various projects involving data analysis, visualization, and database management. I've explored tools such as SQL, Python, Power BI, and Tableau to transform raw data into meaningful insights and practical solutions.
+
+I'm always curious to learn something new, experiment with different approaches, and challenge myself through projects that connect technology with real-world problems.
+
+Currently, I'm looking forward to growing my experience in the data field and turning what I learn into something impactful.',
  dots:['Data projects','Teamwork','Badminton']},
 education:[{t:'Universitas Multimedia Nusantara',sub:'Bachelor’s in Information Systems, Big Data',when:'2024 – Present',score:'3.79',out:'GPA / 4.0',tags:['Database Systems','Data Analysis','Big Data Analytics','Data Warehouse','Data Visualization','Data Modelling','Advance Big Data Analytics']}],
 work:[
